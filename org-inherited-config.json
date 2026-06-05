@@ -6,8 +6,6 @@
   ],
   "timezone": "Europe/Zurich",
   "platformAutomerge": true,
-  "onboarding": false,
-  "requireConfig": "optional",
   "packageRules": [
     {
       "description": "Automerge non-major updates once CI passes",
