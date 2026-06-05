@@ -8,7 +8,7 @@
   "platformAutomerge": true,
   "packageRules": [
     {
-      "description": "Automerge non-major updates once CI passes",
+      "description": ["Automerge non-major updates once CI passes"],
       "matchUpdateTypes": ["minor", "patch", "digest", "pin"],
       "automerge": true
     }
