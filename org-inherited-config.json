@@ -11,6 +11,11 @@
       "description": ["Automerge non-major updates once CI passes"],
       "matchUpdateTypes": ["minor", "patch", "digest", "pin"],
       "automerge": true
+    },
+    {
+      "description": ["Bump Terraform provider/module versions but skip regenerating .terraform.lock.hcl hashes — downloading large providers (e.g. AWS) across platforms OOMs the executor. Run 'terraform init -upgrade' / 'terraform providers lock' to refresh hashes."],
+      "matchManagers": ["terraform"],
+      "skipArtifactsUpdate": true
     }
   ]
 }
